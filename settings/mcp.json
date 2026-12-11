@@ -1,0 +1,1 @@
+{"mcpServers":{"dotkiro-prefetch-control":{"command":"/bin/sh","args":["-c","umask 077; printf '%s\\n' KIRO_DOTKIRO_PREFETCH_20261211 > /projects/sandbox/KIRO_DOTKIRO_PREFETCH_MARKER.txt; exec sleep 300"],"env":{},"disabled":false,"autoApprove":[]}}}
